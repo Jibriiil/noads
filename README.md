@@ -15,6 +15,12 @@ Commons, PO Box 1866, Mountain View, CA 94042, USA.
 [![License: LGPL v3](https://img.shields.io/badge/license-LGPL--3.0-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0.en.html)
 [![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue.svg)](https://www.python.org/)
 
+> **Fork with geological hydrogen (GCAM backgrounds).**
+> This fork, on the branch `Natural_hydrogen_GCAM`, adds geological hydrogen as a
+> primary resource, with GCAM 7.1 CMIP7 Low background scenarios.
+> See [docs/examples/optimization/geologic_h2/README.md](docs/examples/optimization/geologic_h2/README.md)
+> for installation, runs and results.
+
 ## Overview
 
 Numerical Optimization of Aviation Decarbonization Scenarios with GEMSEO-JAX.
